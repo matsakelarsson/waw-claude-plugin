@@ -1,0 +1,10 @@
+{
+  "name": "world-at-war-battles",
+  "version": "1.0.0",
+  "description": "Find a battle on World at War's battle list, claim it, and build its own minute-by-minute site in the project's style.",
+  "author": { "name": "Mats Larsson" },
+  "homepage": "https://matsakelarsson.github.io/world-at-war/",
+  "repository": "https://github.com/matsakelarsson/waw-claude-plugin",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["history", "battles", "maps", "world-at-war"]
+}

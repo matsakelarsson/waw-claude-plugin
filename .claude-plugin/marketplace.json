@@ -1,0 +1,14 @@
+{
+  "name": "world-at-war",
+  "owner": { "name": "Mats Larsson" },
+  "metadata": {
+    "description": "Claude Code plugins for contributing to World at War, an interactive map of the world's wars."
+  },
+  "plugins": [
+    {
+      "name": "world-at-war-battles",
+      "source": "./plugins/world-at-war-battles",
+      "description": "Find a battle on World at War's battle list, claim it, and build its own minute-by-minute site in the project's style."
+    }
+  ]
+}
